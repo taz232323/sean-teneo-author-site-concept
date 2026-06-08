@@ -415,6 +415,47 @@
         rgba(18, 21, 25, 0.86);
     }
 
+    .contact-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 16px;
+      margin-top: 30px;
+    }
+
+    .contact-link {
+      min-height: 142px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      padding: 22px;
+      border: 1px solid rgba(255,255,255,0.1);
+      color: var(--text);
+      background: rgba(255,255,255,0.035);
+      text-decoration: none;
+      transition: transform 0.3s ease, border-color 0.3s ease, background 0.3s ease;
+    }
+
+    .contact-link:hover,
+    .contact-link:focus-visible {
+      border-color: rgba(214, 169, 91, 0.38);
+      background: rgba(214, 169, 91, 0.08);
+      transform: translateY(-4px);
+    }
+
+    .contact-link strong {
+      color: var(--gold);
+      font-family: Cinzel, serif;
+      font-size: 1.35rem;
+      line-height: 1;
+      text-transform: uppercase;
+    }
+
+    .contact-link span {
+      color: var(--muted);
+      font-size: 0.92rem;
+      line-height: 1.45;
+    }
+
     .author-card {
       display: grid;
       grid-template-columns: 1fr 1fr;
@@ -509,7 +550,7 @@
         white-space: nowrap;
       }
 
-      .hero, .section-grid, .newsletter, .author-card { grid-template-columns: 1fr; }
+      .hero, .section-grid, .newsletter, .author-card, .contact-grid { grid-template-columns: 1fr; }
       .hero { padding: 138px 24px 48px; gap: 42px; }
       .inner { padding: 54px 24px; }
       .intel-strip { right: 0; }
@@ -525,6 +566,7 @@
       <a href="#lucas">Lucas Graves</a>
       <a href="#about">About</a>
       <a href="#newsletter">Newsletter</a>
+      <a href="#contact">Contact</a>
     </nav>
   </header>
 
@@ -538,7 +580,7 @@
           A character-driven action thriller built on old wounds, criminal empires, and the cost of survival.
         </p>
         <div class="button-row">
-          <a class="button button-primary" href="#books">Buy the Book</a>
+          <a class="button button-primary" href="https://www.amazon.com/dp/1961792006" target="_blank" rel="noreferrer">Buy on Amazon</a>
           <a class="button" href="#lucas">Read the Opening</a>
           <a class="button" href="#newsletter">Join Sean's List</a>
         </div>
@@ -570,6 +612,10 @@
             A polished author site could turn scattered retailer traffic into a central hub for the saga:
             series order, reader updates, launch news, and a newsletter that belongs to the author.
           </p>
+          <div class="button-row">
+            <a class="button button-primary" href="https://www.amazon.com/dp/1961792006" target="_blank" rel="noreferrer">Buy on Amazon</a>
+            <a class="button" href="https://www.goodreads.com/book/show/178232360-vagabond" target="_blank" rel="noreferrer">View on Goodreads</a>
+          </div>
           <div class="case-board" style="margin-top: 28px;">
             <div class="case-item">
               <span>Lead</span>
@@ -657,8 +703,33 @@
           </div>
           <div class="signup">
             <input value="reader@example.com" aria-label="Email">
-            <a class="button button-primary" href="#">Get Updates</a>
+            <a class="button button-primary" href="#contact">Get Updates</a>
           </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="band reveal" id="contact">
+      <div class="inner">
+        <p class="eyebrow">Connect</p>
+        <h2>Find Sean Teneo Online.</h2>
+        <p class="copy">
+          A finished author site could collect these links in one polished contact section, making it easier
+          for readers, reviewers, and press to reach the right destination.
+        </p>
+        <div class="contact-grid">
+          <a class="contact-link" href="https://www.amazon.com/dp/1961792006" target="_blank" rel="noreferrer">
+            <strong>Amazon</strong>
+            <span>Send readers straight to the Vagabond purchase page.</span>
+          </a>
+          <a class="contact-link" href="https://www.goodreads.com/author/show/40169606.Sean_Teneo" target="_blank" rel="noreferrer">
+            <strong>Goodreads</strong>
+            <span>Author profile, ratings, reviews, and reader activity.</span>
+          </a>
+          <a class="contact-link" href="https://x.com/SeanTeneo" target="_blank" rel="noreferrer">
+            <strong>X / Twitter</strong>
+            <span>Social contact point for reader updates and direct outreach.</span>
+          </a>
         </div>
       </div>
     </section>
